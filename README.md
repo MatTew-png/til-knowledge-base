@@ -19,8 +19,8 @@
 
 | สัปดาห์ | Track | มินิโปรเจกต์ | สถานะ |
 | :--- | :--- | :--- | :--- |
-| **Weeks 1–2** | Full-Stack Web & SaaS | `til-hub-web` (เว็บค้นหาและอ่าน TIL Markdown ของตัวเอง) | 🟡 Ready ([Spec](./01-fullstack-saas/2026-12-19-week1-til-hub-spec.md)) |
-| **Weeks 3–4** | AI / ML & Automation | `local-knowledge-rag-cli` (CLI ถาม-ตอบจากโน้ตใน Repo นี้) | ⚪ Planned |
+| **Weeks 1–2** | Full-Stack Web & SaaS | [`til-hub-web`](https://github.com/MatTew-png/til-hub-web) ([Live ↗](https://til-hub-web.jansanga-new.workers.dev)) | ✅ Live |
+| **Weeks 3–4** | AI / ML & Automation | [`local-knowledge-rag-cli`](https://github.com/MatTew-png/local-knowledge-rag-cli) (CLI ค้นหาและถาม-ตอบจากโน้ตใน Repo นี้) | ✅ Shipped |
 | **Weeks 5–6** | Enterprise & Business | `mini-approval-engine` (Workflow อนุมัติ + Audit Log + BRD) | ⚪ Planned |
 | **Weeks 7–8** | Game Dev & Creator Tools | `game-economy-sandbox` หรือ `creator-live-widget` | ⚪ Planned |
 
